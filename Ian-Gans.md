@@ -1,4 +1,4 @@
-- Skillsets you have that would be useful for the group project
+![](https://media.licdn.com/media/AAYAAgSuAAgAAQAAAAAAALvHCea5vkmfTee7XbdUMqcHAA.png)- Skillsets you have that would be useful for the group project
 
 I have some experience with Python coding as well as HTML and CSS from my last few semesters. Good at problem solving and trying to figure things out.
 
